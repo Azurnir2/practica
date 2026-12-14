@@ -21,11 +21,16 @@
 
 Проверка `pg_roles`:
 У обеих ролей `rolsuper`, `rolcreatedb`, `rolcreaterole`, `rolcanlogin`, `rolbypassrls`, `rolinherit` имеют значение `f` (false).
+![](assets/2.png "")
 
-Вывод `\dp s2_sp.work_orders`:
-```text
- Schema | Name         | Type  | Access privileges                       
---------+--------------+-------+-----------------------------------------
- s2_sp  | work_orders  | table | labuser=arwdDxt/labuser                +
-        |              |       | s2_reader=r/labuser                    +
-        |              |       | s2_editor=arw/labuser                   
+![](assets/1.png "")
+
+![](assets/3.png "")
+
+![](assets/4.png "")
+
+![](assets/5.png "")
+
+![](assets/6.png "")
+
+![](assets/7.png "")
